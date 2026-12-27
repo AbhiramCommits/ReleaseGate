@@ -85,7 +85,7 @@ Rules enforced by the pure state machine in `backend/app/workflow.py`:
 | New request     | ![New request](docs/screenshots/new-request.png)                |
 | Analytics       | ![Analytics](docs/screenshots/analytics.png)                    |
 
-> Screenshot placeholders — drop real captures into `docs/screenshots/`.
+The data shown is the seeded sample data.
 
 ## API surface
 
